@@ -1,0 +1,74 @@
+ body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #fffaf6;
+    }
+
+    /* Navbar */
+    .navbar {
+      background-color: black; /* Coral pink */
+    }
+    .navbar-brand {
+      font-weight: 700;
+      color: white !important;
+    }
+    .nav-link {
+      color: white !important;
+      font-weight: 500;
+    }
+    .nav-link:hover {
+      color: #ffe6cc !important;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(rgba(255, 111, 97, 0.6), rgba(255, 111, 97, 0.6)), 
+                  url('https://images.unsplash.com/photo-1596464716121-7b14e7e3e71b') center/cover no-repeat;
+      height: 85vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+    }
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: 700;
+    }
+
+    /* About */
+    #about {
+      padding: 80px 0;
+    }
+    #about img {
+      border-radius: 20px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    /* Programs */
+    #programs {
+      background-color: #fff3e6;
+      padding: 80px 0;
+    }
+    .program-card {
+      border: none;
+      border-radius: 15px;
+      transition: all 0.3s ease;
+    }
+    .program-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    /* Testimonials */
+    #testimonials {
+      background-color: #e6f7ff;
+      padding: 80px 0;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #ff6f61;
+      color: white;
+      text-align: center;
+      padding: 25px 0;
+    }
